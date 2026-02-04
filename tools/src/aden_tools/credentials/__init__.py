@@ -68,6 +68,7 @@ from .shell_config import (
 )
 from .slack import SLACK_CREDENTIALS
 from .store_adapter import CredentialStoreAdapter
+from .telegram import TELEGRAM_CREDENTIALS
 
 # Merged registry of all credentials
 CREDENTIAL_SPECS = {
@@ -79,6 +80,7 @@ CREDENTIAL_SPECS = {
     **HUBSPOT_CREDENTIALS,
     **SLACK_CREDENTIALS,
     **SERPAPI_CREDENTIALS,
+    **TELEGRAM_CREDENTIALS,
 }
 
 __all__ = [
@@ -110,5 +112,9 @@ __all__ = [
     "HUBSPOT_CREDENTIALS",
     "SLACK_CREDENTIALS",
     "APOLLO_CREDENTIALS",
+<<<<<<< HEAD
     "SERPAPI_CREDENTIALS",
+=======
+    "TELEGRAM_CREDENTIALS",
+>>>>>>> 8ba0717 (feat(tools): add Telegram Bot integration)
 ]

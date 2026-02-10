@@ -150,7 +150,6 @@ def register_all_tools(
         "hubspot_get_deal",
         "hubspot_create_deal",
         "hubspot_update_deal",
-<<<<<<< HEAD
         "query_runtime_logs",
         "query_runtime_log_details",
         "query_runtime_log_raw",

@@ -60,6 +60,7 @@ from .health_check import HealthCheckResult, check_credential_health
 from .hubspot import HUBSPOT_CREDENTIALS
 from .llm import LLM_CREDENTIALS
 from .search import SEARCH_CREDENTIALS
+from .serpapi import SERPAPI_CREDENTIALS
 from .shell_config import (
     add_env_var_to_shell_config,
     detect_shell,
@@ -78,6 +79,7 @@ CREDENTIAL_SPECS = {
     **GITHUB_CREDENTIALS,
     **HUBSPOT_CREDENTIALS,
     **SLACK_CREDENTIALS,
+    **SERPAPI_CREDENTIALS,
     **BIGQUERY_CREDENTIALS,
 }
 
@@ -110,5 +112,6 @@ __all__ = [
     "HUBSPOT_CREDENTIALS",
     "SLACK_CREDENTIALS",
     "APOLLO_CREDENTIALS",
+    "SERPAPI_CREDENTIALS",
     "BIGQUERY_CREDENTIALS",
 ]

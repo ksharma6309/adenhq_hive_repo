@@ -112,9 +112,6 @@ __all__ = [
     "HUBSPOT_CREDENTIALS",
     "SLACK_CREDENTIALS",
     "APOLLO_CREDENTIALS",
-<<<<<<< HEAD
     "SERPAPI_CREDENTIALS",
-=======
     "TELEGRAM_CREDENTIALS",
->>>>>>> 8ba0717 (feat(tools): add Telegram Bot integration)
 ]
